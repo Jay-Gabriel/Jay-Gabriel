@@ -25,9 +25,25 @@
 <br /><br />
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/threejs-stage-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/threejs-stage-light.gif" />
+  <img src="./assets/threejs-stage-dark.gif" width="100%" alt="Three.js WebGL & GSAP Motion Stage" />
+</picture>
+
+<br /><br />
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
   <img src="./assets/bento-dark.svg" width="100%" alt="Engineering Focus — Full-Stack Product & AI Systems" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/gsap-wave-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/gsap-wave-light.gif" />
+  <img src="./assets/gsap-wave-dark.gif" width="100%" alt="Three.js GLSL Particle Wave" />
 </picture>
 
 </div>
@@ -48,11 +64,15 @@
 
 ### Tech Stack
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend & 3D** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-18181b?style=flat-square&logo=angular&logoColor=DD0031) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwind-css&logoColor=06B6D4) ![Three.js](https://img.shields.io/badge/Three.js-18181b?style=flat-square&logo=three.js&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-18181b?style=flat-square&logo=greensock&logoColor=88CE02) |
-| **Backend & Mobile** | ![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=node.js&logoColor=339933) ![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs&logoColor=E0234E) ![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB) ![Django](https://img.shields.io/badge/Django-18181b?style=flat-square&logo=django&logoColor=44B78B) ![Laravel](https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=FF2D20) ![Expo](https://img.shields.io/badge/Expo-18181b?style=flat-square&logo=expo&logoColor=white) |
-| **Data & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=4479A1) ![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=FCC624) |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-orbit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-orbit-light.svg" />
+  <img src="./assets/stack-orbit-dark.svg" width="100%" alt="Tech Stack Matrix — Frontend & 3D, Backend & Mobile, Data & Infra" />
+</picture>
+
+</div>
 
 <br />
 
@@ -89,6 +109,6 @@
 
 <br /><br />
 
-<sub>Built with clarity &amp; precision · <a href="mailto:trangiabao433@gmail.com">trangiabao433@gmail.com</a></sub>
+<sub>Built with Three.js, GSAP &amp; SVG Motion · <a href="mailto:trangiabao433@gmail.com">trangiabao433@gmail.com</a></sub>
 
 </div>

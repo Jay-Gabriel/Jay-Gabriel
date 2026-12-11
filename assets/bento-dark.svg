@@ -1,18 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none" role="img" aria-label="Engineering Focus Bento Grid">
   <defs>
     <radialGradient id="bento-glow-left-dark" cx="0.15" cy="0.1" r="0.75">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.09" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11" />
       <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="bento-glow-right-dark" cx="0.15" cy="0.1" r="0.75">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.1" />
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.12" />
       <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="shimmer-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="shimmer-purple-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-l-dark"><rect x="1" y="1" width="440" height="218" rx="14" /></clipPath>
+    <clipPath id="card-r-dark"><rect x="459" y="1" width="440" height="218" rx="14" /></clipPath>
+    <style>
+      .cube-spin { transform-box: fill-box; transform-origin: center; animation: spinSlow 14s linear infinite; }
+      .node-pulse-1 { animation: pulseNode 2.4s ease-in-out infinite; }
+      .node-pulse-2 { animation: pulseNode 2.4s ease-in-out 0.6s infinite; }
+      .node-pulse-3 { animation: pulseNode 2.4s ease-in-out 1.2s infinite; }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pulseNode { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
   </defs>
 
   <!-- Left Card -->
-  <rect x="1" y="1" width="440" height="218" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
-  <rect x="1" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-left-dark)" />
+  <g clip-path="url(#card-l-dark)">
+    <rect x="1" y="1" width="440" height="218" rx="14" fill="#09090b" />
+    <rect x="1" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-left-dark)" />
+    <rect x="-140" y="1" width="140" height="2" fill="url(#shimmer-dark)">
+      <animate attributeName="x" values="-140;460" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="1" y="1" width="440" height="218" rx="14" stroke="#27272a" stroke-width="1.2" />
+
+  <!-- Animated 3D isometric wireframe cube icon -->
+  <g class="cube-spin" opacity="0.85">
+    <polygon points="396,24 410,32 410,48 396,56 382,48 382,32" stroke="#38bdf8" stroke-width="1.3" fill="none" />
+    <path d="M382,32 L396,40 L410,32 M396,40 L396,56" stroke="#38bdf8" stroke-width="1.1" opacity="0.7" />
+  </g>
+
   <text x="28" y="36" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">01 / FULL-STACK PRODUCT</text>
   <text x="28" y="64" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="650">Web, Mobile &amp; 3D Interfaces</text>
   <text x="28" y="92" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">End-to-end engineering from system specs &amp; APIs</text>
@@ -37,8 +70,27 @@
   <text x="345" y="189" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Prisma</text>
 
   <!-- Right Card -->
-  <rect x="459" y="1" width="440" height="218" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
-  <rect x="459" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-right-dark)" />
+  <g clip-path="url(#card-r-dark)">
+    <rect x="459" y="1" width="440" height="218" rx="14" fill="#09090b" />
+    <rect x="459" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-right-dark)" />
+    <rect x="319" y="1" width="140" height="2" fill="url(#shimmer-purple-dark)">
+      <animate attributeName="x" values="319;920" dur="3.8s" begin="1.4s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="459" y="1" width="440" height="218" rx="14" stroke="#27272a" stroke-width="1.2" />
+
+  <!-- Animated Neural Nodes Icon -->
+  <g opacity="0.9">
+    <path d="M842,32 L858,24 L870,38 L854,50 Z" stroke="#a78bfa" stroke-width="1.1" opacity="0.45" />
+    <line x1="842" y1="32" x2="870" y2="38" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 3">
+      <animate attributeName="stroke-dashoffset" values="12;0" dur="1.5s" repeatCount="indefinite" />
+    </line>
+    <circle class="node-pulse-1" cx="842" cy="32" r="3" fill="#a78bfa" />
+    <circle class="node-pulse-2" cx="858" cy="24" r="2.6" fill="#38bdf8" />
+    <circle class="node-pulse-3" cx="870" cy="38" r="3" fill="#a78bfa" />
+    <circle class="node-pulse-2" cx="854" cy="50" r="2.6" fill="#38bdf8" />
+  </g>
+
   <text x="486" y="36" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">02 / AI &amp; AGENTIC SYSTEMS</text>
   <text x="486" y="64" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="650">LLM Pipelines &amp; Reliability</text>
   <text x="486" y="92" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Designing retrieval-augmented workflows, tool-using</text>
