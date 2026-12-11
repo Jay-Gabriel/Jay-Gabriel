@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none" role="img" aria-label="Engineering Focus Bento Grid">
+  <defs>
+    <radialGradient id="bento-glow-left-light" cx="0.15" cy="0.1" r="0.75">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bento-glow-right-light" cx="0.15" cy="0.1" r="0.75">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Left Card -->
+  <rect x="1" y="1" width="440" height="218" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.2" />
+  <rect x="1" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-left-light)" />
+  <text x="28" y="36" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">01 / FULL-STACK PRODUCT</text>
+  <text x="28" y="64" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="650">Web, Mobile &amp; 3D Interfaces</text>
+  <text x="28" y="92" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">End-to-end engineering from system specs &amp; APIs</text>
+  <text x="28" y="112" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">to fluid, responsive web, mobile &amp; 3D products.</text>
+
+  <rect x="28" y="138" width="74" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="65" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Next.js</text>
+  <rect x="110" y="138" width="92" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="156" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">TypeScript</text>
+  <rect x="210" y="138" width="100" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="260" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">React / Expo</text>
+  <rect x="318" y="138" width="80" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="358" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Three.js</text>
+
+  <rect x="28" y="172" width="68" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="62" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">NestJS</text>
+  <rect x="104" y="172" width="98" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="153" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Django REST</text>
+  <rect x="210" y="172" width="94" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="257" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">PostgreSQL</text>
+  <rect x="312" y="172" width="66" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="345" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Prisma</text>
+
+  <!-- Right Card -->
+  <rect x="459" y="1" width="440" height="218" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.2" />
+  <rect x="459" y="1" width="440" height="218" rx="14" fill="url(#bento-glow-right-light)" />
+  <text x="486" y="36" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">02 / AI &amp; AGENTIC SYSTEMS</text>
+  <text x="486" y="64" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="650">LLM Pipelines &amp; Reliability</text>
+  <text x="486" y="92" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Designing retrieval-augmented workflows, tool-using</text>
+  <text x="486" y="112" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">agents, evaluation benchmarks &amp; safety guardrails.</text>
+
+  <rect x="486" y="138" width="104" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="538" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ReAct Agents</text>
+  <rect x="598" y="138" width="110" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="653" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">RAG &amp; Context</text>
+  <rect x="716" y="138" width="112" height="26" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+  <text x="772" y="155" text-anchor="middle" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Data Ingestion</text>
+
+  <rect x="486" y="172" width="88" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="530" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Evaluation</text>
+  <rect x="582" y="172" width="90" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="627" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Guardrails</text>
+  <rect x="680" y="172" width="108" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+  <text x="734" y="189" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Observability</text>
+</svg>

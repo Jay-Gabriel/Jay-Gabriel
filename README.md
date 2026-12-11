@@ -1,290 +1,94 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Welcome%20to%20My%20Digital%20Space!&fontSize=50&fontAlignY=35&animation=fadeIn&fontColor=fff" alt="Header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Jay — Full-Stack & AI Engineer" />
+</picture>
 
-# 👋 Hi there, I'm Jay! 
+<br /><br />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Full-Stack+Developer+%F0%9F%9A%80;Frontend+Specialist+%F0%9F%8E%A8;UI%2FUX+Enthusiast+%E2%9C%A8;Fast+Learner+%26+Problem+Solver+%F0%9F%92%A1;Building+Amazing+Web+Experiences!;Code+%7C+Coffee+%7C+Create+%E2%98%95" alt="Typing SVG" />
+<a href="https://github.com/Jay-Gabriel">
+  <img src="https://img.shields.io/github/followers/Jay-Gabriel?style=flat-square&logo=github&label=Followers&labelColor=18181b&color=27272a" alt="GitHub Followers" />
+</a>
+<a href="mailto:trangiabao433@gmail.com">
+  <img src="https://img.shields.io/badge/Email-trangiabao433%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://union-fam.vercel.app">
+  <img src="https://img.shields.io/badge/Live_Demo-unionFam_3D-7c3aed?style=flat-square&logo=vercel&logoColor=white" alt="unionFam Live Demo" />
+</a>
+<a href="https://www.facebook.com/JayGabriel157">
+  <img src="https://img.shields.io/badge/Facebook-JayGabriel157-18181b?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Jay-Gabriel&style=flat-square&color=7c3aed&label=VIEWS" alt="Profile Views" />
 
-<p align="center">
-  <a href="https://github.com/giabao15703">
-    <img src="https://img.shields.io/github/followers/yourusername?label=Followers&style=for-the-badge&color=A855F7&labelColor=1e293b" alt="GitHub Badge">
-  </a>
-  <a href="mailto:trangiabao433@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img src="./assets/bento-dark.svg" width="100%" alt="Engineering Focus — Full-Stack Product & AI Systems" />
+</picture>
 
 </div>
 
----
+<br />
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+### Featured Work
 
-## 🚀 About Me
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **unionFam** | Interactive 3D Life Lab & Living Life Map Studio featuring real-time WebGL lighting, Mindful Radio, and an AI Companion Terminal | `TypeScript` · `React Three Fiber` · `WebGL` | [Live](https://union-fam.vercel.app) · [Repo](https://github.com/Jay-Gabriel/unionFam) |
+| **aerolith-the-singing-atoll** | Offline-first third-person 3D adventure built from procedural Three.js geometry, WebGL visuals, and Web Audio | `TypeScript` · `Three.js` · `WebGL` · `Web Audio` | [Repo](https://github.com/Jay-Gabriel/aerolith-the-singing-atoll) |
+| **QLDA-FE & QLDA-BE** | NextPro Nx monorepo frontend (`GraphQL` codegen) paired with Django REST Core API & role-based permissions | `TypeScript` · `Python` · `Django REST` | [Frontend](https://github.com/Jay-Gabriel/QLDA-FE) · [Backend](https://github.com/Jay-Gabriel/QLDA-BE) |
+| **crawl-data** | Financial & stock market data engine with automated crawlers, structured SQLite storage, and TradingView charts | `Python` · `SQLite` · `Data Pipeline` | [Repo](https://github.com/Jay-Gabriel/crawl-data) |
+| **AI & Agentic Systems** | ReAct loop agents, RAG retrieval & context engineering, data ingestion, evaluation benchmarks, guardrails & `companyAI` | `Python` · `TypeScript` · `LLMs` · `RAG` | [companyAI](https://github.com/Jay-Gabriel/companyAI) · [Repos](https://github.com/Jay-Gabriel?tab=repositories) |
 
-> *"Passionate developer who transforms ideas into elegant, user-centric digital experiences"*
+<br />
 
-```typescript
-const aboutMe = {
-    name: "Jay",
-    role: "Full-Stack Developer",
-    location: "🌏 Vietnam",
-    code: ["TypeScript", "JavaScript", "Python", "PHP"],
-    technologies: {
-        frontend: ["Next.js", "React", "Angular", "GSAP"],
-        backend: ["Node.js", "Laravel", "Express"],
-        databases: ["MongoDB", "MySQL", "PostgreSQL"],
-        devOps: ["Docker", "Linux", "Git", "CI/CD"],
-    },
-    currentlyLearning: ["Micro-Frontends", "AI Integration", "AWS"],
-    funFact: "I can debug code faster than deciding what to eat! 🍕"
-};
-```
+### Tech Stack
 
-- 🎨 **Frontend Specialist** with 2+ years crafting beautiful, responsive interfaces
-- 💡 **Quick Learner** who thrives on mastering new technologies and frameworks
-- 🌟 **Problem Solver** dedicated to writing clean, maintainable, and scalable code
-- 🔭 Currently exploring **advanced animation techniques with GSAP** and **micro-frontend architectures**
-- 🌱 Always learning and staying updated with the latest web development trends
-- 🎯 **Passionate** about creating seamless user experiences with modern web technologies
-- ⚡ Fun fact: I can debug code faster than I can decide what to eat for lunch! 🍕
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend & 3D** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6) ![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-18181b?style=flat-square&logo=angular&logoColor=DD0031) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwind-css&logoColor=06B6D4) ![Three.js](https://img.shields.io/badge/Three.js-18181b?style=flat-square&logo=three.js&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-18181b?style=flat-square&logo=greensock&logoColor=88CE02) |
+| **Backend & Mobile** | ![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=node.js&logoColor=339933) ![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs&logoColor=E0234E) ![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB) ![Django](https://img.shields.io/badge/Django-18181b?style=flat-square&logo=django&logoColor=44B78B) ![Laravel](https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=FF2D20) ![Expo](https://img.shields.io/badge/Expo-18181b?style=flat-square&logo=expo&logoColor=white) |
+| **Data & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=4479A1) ![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=FCC624) |
 
-<br clear="right"/>
+<br />
 
----
-
-## 💼 Technical Arsenal
+### GitHub Analytics
 
 <div align="center">
 
-### 🎨 Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🎭 Styling & Animation
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-
-### ⚙️ Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### 🗄️ Database & DevOps
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-
----
-
-## 🎯 Skill Proficiency
-
-<div align="center">
-
-```javascript
-const skills = {
-    frontend: {
-        frameworks: ["Next.js", "React.js", "Angular"],
-        styling: ["Tailwind CSS", "SASS", "CSS3"],
-        animation: ["GSAP", "Framer Motion"],
-        expertise: "⭐⭐⭐⭐⭐ 95%"
-    },
-    backend: {
-        runtime: ["Node.js", "Python"],
-        frameworks: ["Express.js", "Laravel"],
-        expertise: "⭐⭐⭐⭐ 80%"
-    },
-    devops: {
-        tools: ["Docker", "Git", "Linux Server"],
-        database: ["MongoDB"],
-        expertise: "⭐⭐⭐⭐ 75%"
-    },
-    softSkills: {
-        learning: "Fast & Adaptive ⚡",
-        problemSolving: "Creative & Analytical 🧠",
-        collaboration: "Team Player 🤝"
-    }
-};
-```
-
-</div>
-
----
-<br/>
-
-### 📊 Weekly Development Breakdown
-
-```text
-TypeScript   12 hrs 30 mins  ███████████████░░░░░░  58.2%
-JavaScript   4 hrs 15 mins   ████░░░░░░░░░░░░░░░░░  19.8%
-HTML/CSS     2 hrs 45 mins   ███░░░░░░░░░░░░░░░░░░  12.8%
-Python       1 hr 20 mins    ██░░░░░░░░░░░░░░░░░░░   6.2%
-Other        0 hrs 40 mins   █░░░░░░░░░░░░░░░░░░░░   3.0%
-```
-
-</div>
-
-<details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
-  <br/>
-
-- 🎉 Merged PR #42 in **awesome-project** - "Add GSAP scroll animations"
-- 💪 Opened PR #123 in **nextjs-app** - "Implement server-side caching"
-- 🗣 Commented on #89 in **react-library** - "Great implementation!"
-- ⭐ Starred **typescript-guide** - "Awesome TypeScript patterns"
-- 🔱 Forked **docker-compose-templates** for microservices setup
-
-</details>
-
----
-
-## 💡 What I'm Currently Learning
-
-<div align="center">
-
-| Technology | Progress | Focus Area |
-|:---:|:---:|:---:|
-| 🎨 Advanced GSAP Animations | ████████░░ 80% | Complex Timeline Sequences |
-| 🚀 Micro-Frontends | ██████░░░░ 60% | Module Federation |
-| 🤖 AI Integration | ████░░░░░░ 40% | OpenAI API & LangChain |
-| ☁️ AWS Services | █████░░░░░ 50% | Lambda & S3 Deployment |
-
-</div>
-
----
-
-
-## 🎨 Code Philosophy
-
-<div align="center">
-
-```typescript
-class Developer {
-    name: string = "Jay";
-    skills: string[] = ["Frontend", "Backend", "DevOps"];
-    
-    constructor() {
-        this.drinkCoffee();
-        this.writeCleanCode();
-        this.neverStopLearning();
-    }
-    
-    drinkCoffee(): void {
-        console.log("☕ Fueling creativity...");
-    }
-    
-    writeCleanCode(): void {
-        console.log("✨ Crafting elegant solutions...");
-    }
-    
-    neverStopLearning(): void {
-        console.log("📚 Expanding knowledge every day...");
-    }
-}
-
-const me = new Developer();
-```
-
-</div>
-
----
-
-## 🎯 2025 Goals
-
-- [ ] 🚀 Contribute to 10+ open-source projects
-- [ ] 📝 Write 20+ technical blog posts
-- [ ] 🎓 Master advanced TypeScript patterns
-- [ ] 🌟 Build 5 production-ready side projects
-- [ ] 👥 Mentor 3 junior developers
-- [ ] 📱 Launch a mobile app using React Native
-- [ ] 🏆 Achieve 1000+ GitHub stars across repositories
-
----
-
-## 💬 Ask Me About
-
-<div align="center">
-
-`Next.js` • `React Hooks` • `Tailwind CSS` • `GSAP Animations` • `Performance Optimization`
-`API Integration` • `Docker Containerization` • `MongoDB` • `Clean Code` • `UI/UX Best Practices`
-
-</div>
-
----
-
-## 🤝 Let's Connect & Collaborate!
-
-<div align="center">
-
-I'm always interested in working on exciting projects and connecting with fellow developers!
-
-📫 **How to reach me:**
-- 📧 Email: trangiabao433@gmail.com
-- 🌐 Facebook: https://www.facebook.com/JayGabriel157
-
-</div>
-
----
-
-<div align="center">
-
-
-## 📊 GitHub Statistics
-
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=giabao15703&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a855f7&line=a855f7&point=ffffff" alt="Contribution Graph"/>
-</div>
-
----
----
-
-### 🎭 Animated Stats
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=giabao15703&theme=tokyonight" alt="Profile Details"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=giabao15703&theme=tokyonight" alt="Repos per Language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=giabao15703&theme=tokyonight" alt="Most Commit Language"/>
-
-<br/>
-
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=900&lines=⭐+Star+my+repositories+if+you+find+them+useful!;💡+Open+to+collaborations+and+interesting+projects!;🚀+Let's+build+something+amazing+together!" alt="Footer Typing SVG" />
-
- 
-### ⚡ Fun Facts & Interests
-
-🎮 Gaming Enthusiast | 🎵 Music Lover | 📸 Photography | ✈️ Travel | 📚 Reading Tech Blogs
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=40&fontAlignY=70&animation=twinkling" alt="Footer"/>
-
-<br/>
-
-### 👀 Profile Views Counter
-
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-
-![Visitors](https://api.visitorbadge.io/api/visitors?path=yourusername&label=VISITORS&countColor=%23A855F7&style=for-the-badge&labelStyle=upper)
-
-<br/>
-
-**"Code is like humor. When you have to explain it, it's bad."** – Cory House
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jay-Gabriel&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jay-Gabriel&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jay-Gabriel&theme=github_dark" width="100%" alt="Jay-Gabriel Profile Summary" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jay-Gabriel&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jay-Gabriel&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jay-Gabriel&theme=github_dark" width="49%" alt="Repos per Language" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jay-Gabriel&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jay-Gabriel&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jay-Gabriel&theme=github_dark" width="49%" alt="GitHub Stats" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Jay-Gabriel&hide_border=false&background=09090B&border=27272A&stroke=27272A&ring=A78BFA&fire=A78BFA&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=A78BFA&sideLabels=A1A1AA&dates=71717A" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Jay-Gabriel&hide_border=false&background=FFFFFF&border=E4E4E7&stroke=E4E4E7&ring=7C3AED&fire=7C3AED&currStreakNum=09090B&sideNums=09090B&currStreakLabel=7C3AED&sideLabels=52525B&dates=71717A" />
+  <img src="https://streak-stats.demolab.com/?user=Jay-Gabriel&hide_border=false&background=09090B&border=27272A&stroke=27272A&ring=A78BFA&fire=A78BFA&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=A78BFA&sideLabels=A1A1AA&dates=71717A" width="62%" alt="GitHub Streak" />
+</picture>
+
+<br /><br />
+
+<sub>Built with clarity &amp; precision · <a href="mailto:trangiabao433@gmail.com">trangiabao433@gmail.com</a></sub>
 
 </div>
